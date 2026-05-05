@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf6f1"/>
+      <stop offset="100%" stop-color="#e7d8c3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b65a3c"/>
+      <stop offset="100%" stop-color="#9a4a30"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8b896"/>
+      <stop offset="100%" stop-color="#5a4a3f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Decorative crochet circle pattern -->
+  <g opacity="0.18" stroke="#b65a3c" stroke-width="2" fill="none">
+    <circle cx="980" cy="160" r="60"/>
+    <circle cx="980" cy="160" r="40"/>
+    <circle cx="980" cy="160" r="20"/>
+    <circle cx="1080" cy="500" r="80"/>
+    <circle cx="1080" cy="500" r="55"/>
+    <circle cx="1080" cy="500" r="30"/>
+  </g>
+
+  <!-- Mock card peça -->
+  <rect x="720" y="200" width="320" height="260" rx="18" fill="url(#card)"/>
+  <rect x="720" y="200" width="320" height="260" rx="18" fill="rgba(0,0,0,0.1)"/>
+
+  <!-- Pill -->
+  <rect x="80" y="120" width="240" height="40" rx="20" fill="#b65a3c"/>
+  <text x="200" y="146" font-family="Inter, sans-serif" font-size="16" font-weight="700"
+        fill="#ffffff" text-anchor="middle" letter-spacing="2">CURSO ONLINE · 12 MÓDULOS</text>
+
+  <!-- Title -->
+  <text x="80" y="260" font-family="Cormorant Garamond, Georgia, serif" font-size="72" font-weight="700" fill="#2a221c">
+    Da primeira agulhada
+  </text>
+  <text x="80" y="340" font-family="Cormorant Garamond, Georgia, serif" font-size="72" font-weight="700" fill="#2a221c">
+    à peça pronta em
+  </text>
+  <text x="80" y="420" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="80" font-weight="700" fill="url(#accent)">
+    7 dias.
+  </text>
+
+  <!-- Sub -->
+  <text x="80" y="478" font-family="Inter, sans-serif" font-size="22" fill="#5a4a3f">
+    [NOME DO CURSO] · com [INSTRUTOR(A)]
+  </text>
+
+  <!-- Proof -->
+  <g font-family="Inter, sans-serif" fill="#2a221c">
+    <text x="80" y="552" font-size="18" font-weight="600">+3.200 alunas</text>
+    <text x="260" y="552" font-size="18" font-weight="600">·  4,9 ★</text>
+    <text x="370" y="552" font-size="18" font-weight="600">·  Garantia de 7 dias</text>
+  </g>
+</svg>

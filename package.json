@@ -1,0 +1,22 @@
+{
+  "name": "projeto-croche-vendas",
+  "version": "1.0.0",
+  "description": "Crochet sales project - web application",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'Static site - no build required'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "keywords": [
+    "crochet",
+    "sales",
+    "handmade",
+    "web-app"
+  ],
+  "author": "CredoDivaldo",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
