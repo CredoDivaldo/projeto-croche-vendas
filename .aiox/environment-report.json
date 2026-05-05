@@ -1,0 +1,69 @@
+{
+  "bootstrap": {
+    "timestamp": "2025-05-05T11:15:00Z",
+    "mode": "interactive",
+    "version": "1.1.0"
+  },
+  "environment": {
+    "os": "macOS Darwin",
+    "shell": "/bin/zsh",
+    "projectName": "projeto-croche-vendas",
+    "projectPath": "/Users/user/10_Projects/projeto-croche-vendas"
+  },
+  "tools": {
+    "essential": {
+      "git": {
+        "installed": true,
+        "version": "2.52.0",
+        "path": "/usr/local/bin/git"
+      },
+      "gh": {
+        "installed": true,
+        "version": "2.87.3",
+        "path": "/usr/local/bin/gh"
+      },
+      "node": {
+        "installed": true,
+        "version": "v22.22.0",
+        "path": "/usr/local/opt/node@22/bin/node"
+      },
+      "npm": {
+        "installed": true,
+        "version": "10.9.4",
+        "path": "/usr/local/opt/node@22/bin/npm"
+      }
+    },
+    "optional": {}
+  },
+  "github": {
+    "authenticated": true,
+    "account": "CredoDivaldo",
+    "tokenScopes": ["gist", "read:org", "repo", "workflow"],
+    "repository": {
+      "name": "projeto-croche-vendas",
+      "url": "https://github.com/CredoDivaldo/projeto-croche-vendas",
+      "visibility": "public",
+      "created": "2025-05-05T11:15:00Z"
+    }
+  },
+  "git": {
+    "initialized": true,
+    "branch": "main",
+    "remote": "origin",
+    "initialCommit": "45ffebb - Initial commit: AIOX framework setup"
+  },
+  "project": {
+    "structure": {
+      "docs": true,
+      "aiox": true,
+      "gitignore": true,
+      "packageJson": true
+    }
+  },
+  "status": "success",
+  "nextSteps": [
+    "@analyst → Create Project Brief (*create-doc project-brief)",
+    "@pm → Create PRD (*create-doc prd)",
+    "Continue with greenfield-fullstack workflow"
+  ]
+}
